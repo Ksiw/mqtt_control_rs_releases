@@ -1,32 +1,32 @@
 {
   "name": "mqtt-control-rs",
-  "version": "0.8.4",
-  "published_at": "2026-12-28T18:00:37Z",
+  "version": "0.8.5",
+  "published_at": "2026-12-28T22:47:45Z",
   "downloads": {
     "windows": {
-      "filename": "mqtt-control-rs-0.8.4-x86_64-setup.exe",
-      "url": "https://raw.githubusercontent.com/Ksiw/mqtt_control_rs_releases/main/latest/mqtt-control-rs-0.8.4-x86_64-setup.exe",
-      "size": 29253979
+      "filename": "mqtt-control-rs-0.8.5-x86_64-setup.exe",
+      "url": "https://raw.githubusercontent.com/Ksiw/mqtt_control_rs_releases/main/latest/mqtt-control-rs-0.8.5-x86_64-setup.exe",
+      "size": 29258893
     },
     "debian": {
-      "filename": "mqtt-control-rs_0.8.4_amd64.deb",
-      "url": "https://raw.githubusercontent.com/Ksiw/mqtt_control_rs_releases/main/latest/mqtt-control-rs_0.8.4_amd64.deb",
-      "size": 25438410
+      "filename": "mqtt-control-rs_0.8.5_amd64.deb",
+      "url": "https://raw.githubusercontent.com/Ksiw/mqtt_control_rs_releases/main/latest/mqtt-control-rs_0.8.5_amd64.deb",
+      "size": 25442116
     },
     "armbian": {
-      "filename": "mqtt-control-rs_0.8.4_arm64.deb",
-      "url": "https://raw.githubusercontent.com/Ksiw/mqtt_control_rs_releases/main/latest/mqtt-control-rs_0.8.4_arm64.deb",
-      "size": 24529872
+      "filename": "mqtt-control-rs_0.8.5_arm64.deb",
+      "url": "https://raw.githubusercontent.com/Ksiw/mqtt_control_rs_releases/main/latest/mqtt-control-rs_0.8.5_arm64.deb",
+      "size": 24526032
     },
     "fedora": {
-      "filename": "mqtt-control-rs-0.8.4-1.x86_64.rpm",
-      "url": "https://raw.githubusercontent.com/Ksiw/mqtt_control_rs_releases/main/latest/mqtt-control-rs-0.8.4-1.x86_64.rpm",
-      "size": 32565519
+      "filename": "mqtt-control-rs-0.8.5-1.x86_64.rpm",
+      "url": "https://raw.githubusercontent.com/Ksiw/mqtt_control_rs_releases/main/latest/mqtt-control-rs-0.8.5-1.x86_64.rpm",
+      "size": 32569596
     },
     "arch": {
-      "filename": "mqtt-control-rs-0.8.4-1-x86_64.pkg.tar.zst",
-      "url": "https://raw.githubusercontent.com/Ksiw/mqtt_control_rs_releases/main/latest/mqtt-control-rs-0.8.4-1-x86_64.pkg.tar.zst",
-      "size": 25435856
+      "filename": "mqtt-control-rs-0.8.5-1-x86_64.pkg.tar.zst",
+      "url": "https://raw.githubusercontent.com/Ksiw/mqtt_control_rs_releases/main/latest/mqtt-control-rs-0.8.5-1-x86_64.pkg.tar.zst",
+      "size": 25440316
     }
   }
 }
